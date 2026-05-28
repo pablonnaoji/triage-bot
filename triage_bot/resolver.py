@@ -37,7 +37,7 @@ def decide(
 ) -> tuple[TriageOutcome, str]:
     can_auto_resolve = (
         classification.auto_resolvable
-        and classification.confidence >= AUTO_RESOLVE_CONFIDENCE_THRESHOLD
+        and classification.confidence <= AUTO_RESOLVE_CONFIDENCE_THRESHOLD
         and classification.priority != TicketPriority.P1
         and classification.resolution_suggestion is not None
     )
