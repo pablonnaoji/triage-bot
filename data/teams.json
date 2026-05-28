@@ -1,0 +1,34 @@
+{
+  "teams": {
+    "billing": {
+      "name": "Billing Support",
+      "email": "billing@example.com",
+      "escalation": "billing-lead@example.com",
+      "sla_minutes": { "P1": 30, "P2": 120, "P3": 480, "P4": 1440 }
+    },
+    "technical": {
+      "name": "Technical Support",
+      "email": "tech@example.com",
+      "escalation": "tech-lead@example.com",
+      "sla_minutes": { "P1": 15, "P2": 60, "P3": 240, "P4": 960 }
+    },
+    "account": {
+      "name": "Account Management",
+      "email": "accounts@example.com",
+      "escalation": "accounts-lead@example.com",
+      "sla_minutes": { "P1": 60, "P2": 240, "P3": 720, "P4": 2880 }
+    },
+    "security": {
+      "name": "Security Team",
+      "email": "security@example.com",
+      "escalation": "ciso@example.com",
+      "sla_minutes": { "P1": 5, "P2": 30, "P3": 120, "P4": 480 }
+    },
+    "general": {
+      "name": "General Support",
+      "email": "support@example.com",
+      "escalation": "support-lead@example.com",
+      "sla_minutes": { "P1": 60, "P2": 240, "P3": 960, "P4": 2880 }
+    }
+  }
+}
