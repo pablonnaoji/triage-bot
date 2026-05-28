@@ -1,0 +1,2 @@
+Triage Bot sits in front of your support queue. When a ticket comes in — via chat, email, or web form — the bot classifies it, decides how urgent it is, and sends it to the right team. For simple, well-understood issues it can resolve the ticket automatically. For anything it's unsure about, it hands off to a human agent with its reasoning attached.
+The goal: zero manual sorting, faster resolutions, a full audit trail.
